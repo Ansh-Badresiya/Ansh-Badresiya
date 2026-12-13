@@ -1,6 +1,6 @@
-# Hi 👋, I'm Ansh Badresiya
+# 👋 Hi, I'm Ansh Badresiya
 
-\<h3 align="center">Backend Developer | AI Engineer | ML Enthusiast\</h3>
+### Backend Developer | AI Engineer | ML Enthusiast
 
 \<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=24&center=true&vCenter=true&width=750&duration=3000&lines=Building+AI-Powered+Applications;Backend+Development;Exploring+Agentic+AI+%26+LLMs;Machine+Learning+Enthusiast;Problem+Solver+%26+DSA+Learner](https://readme-typing-svg.herokuapp.com/?font=Fira+Code\&size=24\&center=true\&vCenter=true\&width=750\&duration=3000\&lines=Building+AI-Powered+Applications;Backend+Development;Exploring+Agentic+AI+%26+LLMs;Machine+Learning+Enthusiast;Problem+Solver+%26+DSA+Learner)" /> \</p>
 
@@ -24,38 +24,48 @@
 
 ### Programming Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=cpp,c,python,postgres,mysql](https://skillicons.dev/icons?i=cpp,c,python,postgres,mysql)" /> \</p>
+
+
+\
+
 
 ### Backend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=fastapi,postgres,mongodb,firebase,docker](https://skillicons.dev/icons?i=fastapi,postgres,mongodb,firebase,docker)" /> \</p>
 
-- FastAPI, REST APIs
+
+
+\
+
+
 - SQLAlchemy, Alembic
-- JWT Authentication, RBAC
-- PostgreSQL, MongoDB, Firebase
-- Docker, Git, GitHub
+- REST APIs
+- JWT Authentication and RBAC
+- Git and GitHub
 
 ### Generative AI & Agentic AI
 
-- LangChain
-- LangGraph
+
+
+\
+
+
 - Large Language Models (LLMs)
 - Retrieval-Augmented Generation (RAG)
-- ChromaDB
-- Vector Search & Semantic Search
+- Vector Search and Semantic Search
 - Human-in-the-Loop Workflows
 - Prompt Engineering
-- Groq API
+- AI Agents and Multi-step Workflows
 
 ### Machine Learning & Data Science
 
-- Scikit-learn
-- XGBoost
-- Pandas & NumPy
+
+
+\
+
+
 - Matplotlib, Seaborn, Plotly
-- Regression, Classification
-- Model Training & Evaluation
+- Regression and Classification
+- Model Training and Evaluation
 - Feature Engineering
 
 ---
@@ -107,7 +117,7 @@
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="170em" src="[https://github-readme-stats.vercel.app/api?username=Ansh-Badresiya&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Ansh-Badresiya\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="170em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ansh-Badresiya&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Ansh-Badresiya\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Ansh-Badresiya&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Ansh-Badresiya\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ansh-Badresiya&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Ansh-Badresiya\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 ## 🔥 GitHub Streak
 
@@ -131,4 +141,6 @@
 
 ---
 
-\<p align="center">   \<i>Building practical solutions with Backend Engineering, Artificial Intelligence, and Problem Solving.\</i> \</p>
+\<p align="center">
+&#x20; \<i>Building practical solutions with Backend Engineering, Artificial Intelligence, and Problem Solving.\</i>
+\</p>
